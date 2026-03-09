@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>org.example</groupId>
-    <artifactId>ServiceDiscovery_July2024</artifactId>
+    <artifactId>ServiceDiscovery</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>ServiceDiscovery_July2024</name>
-    <description>ServiceDiscovery_July2024</description>
+    <name>ServiceDiscovery</name>
+    <description>ServiceDiscovery</description>
     <url/>
     <licenses>
         <license/>

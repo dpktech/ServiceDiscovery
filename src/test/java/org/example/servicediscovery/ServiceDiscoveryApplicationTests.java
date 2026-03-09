@@ -1,10 +1,10 @@
-package org.example.servicediscovery_july2024;
+package org.example.servicediscovery;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ServiceDiscoveryJuly2024ApplicationTests {
+class ServiceDiscoveryApplicationTests {
 
     @Test
     void contextLoads() {
